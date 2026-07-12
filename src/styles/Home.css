@@ -1,0 +1,58 @@
+.home-vanta{
+    width:100%;
+    height:100vh;
+    position:relative;
+    overflow:hidden;
+    border:2px solid black;
+    margin-top: 75px;
+}
+.home-container{
+    position:relative;
+    z-index:2;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding:60px 40px;
+    min-height: 100vh;
+    color:#f1f5f9;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.text-section{
+    max-width:500px;
+}
+.text-section h1{
+  color:white;
+  margin-bottom:10px;
+}
+.text-section h2{
+    font-size:40px;
+    color:white;
+    margin-bottom:10px;
+}
+.text-section p{
+    font-size:16px;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+.highlight{
+    color:#38bdf8;
+}
+.resume-button{
+    padding:10px 20px;
+    background-color: #38bdf8;
+    color:white;
+    border:none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.image-section img{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    object-fit: cover;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    
+}
